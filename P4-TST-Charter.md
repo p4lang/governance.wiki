@@ -41,7 +41,7 @@ Projects within the P4 Project are managed through Working Groups, which are in 
 ## Roles
 
 The following technical roles have been defined. The TST, with approval of the Chief Architect, has the authority to modify, delete and create new technical roles from time to time.
-* "Contributor": Any contributing member of the P4 project who contributes a patch set and has had their code accepted in review by any Project (whether an P4 Core Project or a non-Core Project). Anyone can participate in the project by submitting code for consideration.  For additional information on how to start contributing code to the project please see https://github.com/p4lang/p4-spec/wiki/Maintenance-Process.
+* "Contributor": Any contributing member of the P4 project who contributes a patch set and has had their code accepted in review by any Project (whether an P4 Core Project or a non-Core Project). Anyone can participate in the project by submitting code for consideration.  For additional information on how to start contributing code to the project please see https://github.com/p4lang/governance/wiki/Specification-Maintenance-Process
 * "Reviewer": Anyone can review any patch set. 
 * "Module owner": Someone who can give a +2 review for a part of the codebase and submit code in that area
 * "Project owner": Someone who can give a +2 review and submit anywhere in the codebase
