@@ -88,11 +88,12 @@ In 2020 all five original TST members became members of the initial Advisory Boa
     * Amin Vahdat
 * Newly elected in 2020 (term expires 2022)
     * Andy Fingerhut
-    * Stefan Heule (resigned in 2021)
+    * Stefan Heule
     * Robert Soule
 * Newly elected in 2021 (term expires 2023)
     * JK Lee
     * Steffen Smolka
+    * Noa Zilberman
 * Newly elected in 2022 (term expires 2024)
     * Andy Fingerhut
     * Fabian Ruffy
