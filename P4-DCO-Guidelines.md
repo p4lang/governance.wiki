@@ -12,4 +12,6 @@ The DCO requires the use of a real name that can be used to identify someone in 
 
 Your real name should not be an anonymous id or false name that misrepresents who you are.
 
-These guidelines were adopted from https://github.com/cncf/foundation/blob/main/dco-guidelines.md
+## Source
+
+These guidelines were adopted from https://github.com/cncf/foundation/blob/main/dco-guidelines.md.
