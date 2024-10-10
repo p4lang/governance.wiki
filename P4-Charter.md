@@ -1,6 +1,6 @@
 # Governance Model
 
-Governance of the P4 project is intended to foster openness and technical meritocracy. Stewardship for the P4 project is provided by the P4 Advisory Board and the P4 Technical Steering Team. The ONF provides additional stewardship and engineering resources to host and support the P4 Project.
+Governance of the P4 project is intended to foster openness and technical meritocracy. P4 is hosted by the Linux Foundation, and stewardship for the P4 project is provided by the P4 Directed Fund Governing Board and the P4 Technical Steering Team. Membership in the P4 Directed Fund and Linux Foundation is not required to participate in P4 activities, although membership supports the continued momentum of the project along with member-only benefits. 
 
 # Goals
 
@@ -25,11 +25,11 @@ The overarching governance principle for the P4 project is to act in the best in
 
 # Governance Structure
 
-The P4 project is governed by the P4 Advisory Board, P4 Technical Steering Team (TST), the P4 Chief Architect, and the ONF board of directors.
+The P4 project is governed by the P4 Directed Fund Governing Board, P4 Technical Steering Team (TST), the P4 Chief Architect, and the Linux Foundation. 
 
-## P4 Advisory Board
+## P4 Directed Fund
 
-The advisory board was first formed in September 2020. Its role is to provide strategic direction to the P4 TST and the P4 Chief Architect, and to be a liason to the ONF board of directors.
+The P4 Directed Fund was established in early 2024 when P4 transitioned from ONF to the Linux Foundation. The governing board focuses on the overall vision of the project, along with overseeing the annual budget and governance. 
 
 ## P4 Technical Steering Team
 
@@ -52,7 +52,27 @@ The following technical roles have been defined. The TST, with approval of the C
 * "Project owner": Someone who can give a +2 review and submit anywhere in the codebase
 * "Voting members:" The chief architect, Advisory Board members, TST members, module owners, project owners, and code contributors (who have submitted and had accepted, at least one patch set in the prior twelve (12) months). 
 
-## Advisory Board, TST and Chief Architect
+## Governing Board, TST and Chief Architect
+
+### Current Governing Board
+
+* Nate Foster, Chair (TST Representative),
+* Dan Lenoski (Google),
+* Deb Chatterjee (Intel), 
+
+### Current TST 
+
+* Andy Fingerhut (Chair, 2022 - 2024),
+* Nate Foster (2024 - 2026),
+* Fabian Ruffy (2023 - 2025),
+* Steffen Smolka (2024 - 2026),
+* Hari Thantry (2024 - 2026),
+
+### Current Chief Architect
+
+The current Chief Architect is Fabian Ruffy.
+
+## Prior Years
 
 ### 2019
 
@@ -108,19 +128,13 @@ Before each election, the Chief Architect will determine the appropriate size of
 The TST should use a multiple-candidate method of voting, such as Condorcet Helios or single transferable vote.  Multiple-candidate methods may be replaced by a simple election by a plurality of votes when there are only two candidates for one position to be filled.  No election is required if there is only one candidate running and no voting member voices an objection.  In the event of a tied outcome, the Chief Architect may determine the winner or a process to resolve the tie.
 
 At the time of an election, the following events occur:
-* The ONF shall solicit the voting members for nominations via mailing list;
+* The LF shall solicit the voting members for nominations via mailing list;
 * Voting members may nominate themselves or other voting members for election to the TST;
-* The ONF distributes the nominees to the P4 mailing lists and conducts the election; 
+* The LF distributes the nominees to the P4 mailing lists and conducts the election; 
 * The Chief Architect posts the result to the P4 wiki upon conclusion of the election.
 
-## Advisory Board 
+## Governing Board 
 
-Each P4 Advisory Board Member shall be nominated by the ONF Board. The position has no term limit.
+Members of the P4 Directed Fund Governing Board are appointed via member benefit. Each Premier member is entitled to appoint one representative to the Governing Board for the duration of their membership term. 
 
-## ONF Board Oversight
 
-The ONF board of directors reserves the right to approve or reject the Chief Architect's choice for the size of the TST and the results of TST elections. In addition, the ONF board may appoint a new Chief Architect at any time.
-
-## Right to Separate P4 Project from ONF
-
-The Asset Transfer Agreement, which defined the terms for moving the P4 Project to the ONF, allows the P4 Advisory Board (originally the TST) to separate the P4 Project from the ONF by majority vote for a period of 5 years. During this period, should the ONF board take action to alter the governance of the P4 project, the existing P4 Advisory Board (prior to the ONF board changes taking effect) will have 30 days to elect to separate the P4 project as described under the terms of the Asset Transfer Agreement or to work out other mutually agreeable terms with the ONF board.
