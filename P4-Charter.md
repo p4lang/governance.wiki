@@ -62,7 +62,7 @@ The following technical roles have been defined. The TST, with approval of the C
 
 ### Current TST 
 
-* Andy Fingerhut (Chair, 2022 - 2024),
+* Andy Fingerhut (Chair, 2023 - 2025),
 * Nate Foster (2024 - 2026),
 * Fabian Ruffy (2023 - 2025),
 * Steffen Smolka (2024 - 2026),
