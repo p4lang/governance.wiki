@@ -3,6 +3,7 @@
 Governance of the P4 project is intended to foster openness and technical meritocracy. P4 is hosted by the Linux Foundation, and stewardship for the P4 project is provided by the P4 Directed Fund Governing Board and the P4 Technical Steering Team. Membership in the P4 Directed Fund and Linux Foundation is not required to participate in P4 activities, although membership supports the continued momentum of the project along with member-only benefits. 
 
 [View P4 Directed Fund Charter](https://p4.org/wp-content/uploads/2024/10/p4-fund-charter.pdf)
+
 [View P4 Project Technical Charter](https://p4.org/wp-content/uploads/2024/10/P4-Project-Technical-Charter-January-31-2024-Final.docx.pdf)
 
 # Goals
