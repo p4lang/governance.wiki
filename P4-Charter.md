@@ -37,11 +37,11 @@ The P4 Directed Fund was established in early 2024 when P4 transitioned from ONF
 
 ## P4 Technical Steering Team
 
-The TST is responsible for all technical decisions having to do with the P4 project. Together, the P4 language specifications and codebase are the software distribution ("P4 Core") represented by the P4 trademark. The technical steering team determines the specific artifacts that constitute the P4 Core. For example, sample applications and proprietary extensions may or may not be part of the P4 Core. 
+The TST is responsible for all technical decisions having to do with the P4 project. Together, the P4 language specifications and codebase are the software distribution ("P4 Core") represented by the P4 trademark. The technical steering team determines the specific artifacts that constitute the P4 Core. For example, sample applications and proprietary extensions may or may not be part of the P4 Core. The TST may elect a TST Chair, and the term of TST Chair is 1 year. The TST may also elect a representative to the P4 Governing Board, and the term of the P4 Representative to the Governing Board is 1 year. 
 
 ## P4 Chief Architect
 
-The P4 chief architect (“Chief Architect”) is responsible for managing the day-to-day operations of the P4 project. The Chief Architect may be a member of the TST or an individual from outside the TST. The TST itself is intended to be an oversight body, and is not intended to have responsibility for patch-level decisions affecting the P4 Core.
+The P4 chief architect (“Chief Architect”) is responsible for managing the day-to-day operations of the P4 project. The Chief Architect may be a member of the TST or an individual from outside the TST. The TST itself is intended to be an oversight body, and is not intended to have responsibility for patch-level decisions affecting the P4 Core. The term of the P4 Chief Architect is 1 year. 
 
 ## P4 Working Groups
 
@@ -74,7 +74,7 @@ The following technical roles have been defined. The TST, with approval of the C
 
 ### Current Chief Architect
 
-The current Chief Architect is Fabian Ruffy.
+The current Chief Architect is Fabian Ruffy. 
 
 ## Prior Years
 
