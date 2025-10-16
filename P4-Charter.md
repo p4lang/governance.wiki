@@ -63,6 +63,7 @@ The following technical roles have been defined. The TST, with approval of the C
 * Nate Foster, Chair (TST Representative),
 * Dan Lenoski (Google),
 * Deb Chatterjee (Intel), 
+* Andy Fingerhut (Cisco),
 
 ### Current TST 
 
