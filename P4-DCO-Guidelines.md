@@ -5,7 +5,7 @@ The DCO is a representation by someone stating they have the right to contribute
 That representation is important for legal purposes and was the community-developed outcome after a $1 billion [lawsuit](https://en.wikipedia.org/wiki/SCO%E2%80%93Linux_disputes) by SCO against IBM. The representation is designed to prevent issues but also keep the burden on contributors low. It has proven very adaptable to other projects, is built into git itself (and now also GitHub), and is in use by thousands of projects to avoid more burdensome requirements to contribute (such as a CLA).
 
 ## Technical Instructions
-To sign off the last commit quickly use the git commit --amend --signoff command. The failing check will also include instructions on how to sign off all commits in two steps (using git rebase HEAD~$NUM_COMMITS --signoff). The [Developer Community DCO guide](https://github.com/src-d/guide/blob/master/developer-community/fix-DCO.md#dco-is-missing) also provides helpful tips on fixing DCO inconveniences. Setting up a commit hook in the git repository will automate adding the DCO signoff.
+To sign off the last commit quickly use the `git commit --amend --signoff command`. The failing check will also include instructions on how to sign off all commits in two steps (using `git rebase HEAD~$NUM_COMMITS --signoff`). The [Developer Community DCO guide](https://github.com/src-d/guide/blob/master/developer-community/fix-DCO.md#dco-is-missing) also provides helpful tips on fixing DCO inconveniences. Setting up a commit hook in the git repository will automate adding the DCO signoff.
 
 ## DCO and Real Names
 
