@@ -31,17 +31,17 @@ The overarching governance principle for the P4 project is to act in the best in
 
 The P4 project is governed by the P4 Directed Fund Governing Board, P4 Technical Steering Team (TST), the P4 Chief Architect, and the Linux Foundation. 
 
-## P4 Directed Fund
+## P4 Directed Fund and P4 Governing Board 
 
-The P4 Directed Fund was established in early 2024 when P4 transitioned from ONF to the Linux Foundation. The governing board focuses on the overall vision of the project, along with overseeing the annual budget and governance. 
+The P4 Directed Fund was established in early 2024 when P4 transitioned from ONF to the Linux Foundation. The P4 Governing Board focuses on the overall vision of the project, along with overseeing the annual budget and governance. Members of the P4 Directed Fund Governing Board are appointed via member benefit. Each Premier member is entitled to appoint one representative to the Governing Board for the duration of their membership term. 
 
 ## P4 Technical Steering Team
 
-The TST is responsible for all technical decisions having to do with the P4 project. Together, the P4 language specifications and codebase are the software distribution ("P4 Core") represented by the P4 trademark. The technical steering team determines the specific artifacts that constitute the P4 Core. For example, sample applications and proprietary extensions may or may not be part of the P4 Core. The TST may elect a TST Chair, and the term of TST Chair is 1 year. The TST may also elect a representative to the P4 Governing Board, and the term of the P4 Representative to the Governing Board is 1 year. 
+The TST is responsible for all technical decisions having to do with the P4 project. Together, the P4 language specifications and codebase are the software distribution ("P4 Core") represented by the P4 trademark. The TST determines the specific artifacts that constitute the P4 Core. For example, sample applications and proprietary extensions may or may not be part of the P4 Core. The TST may elect a TST Chair, and the term of TST Chair is 1 year. The TST may also elect a representative to the P4 Governing Board, and the term of the P4 Representative to the Governing Board is 1 year. 
 
 ## P4 Chief Architect
 
-The P4 chief architect (“Chief Architect”) is responsible for managing the day-to-day operations of the P4 project. The Chief Architect may be a member of the TST or an individual from outside the TST. The TST itself is intended to be an oversight body, and is not intended to have responsibility for patch-level decisions affecting the P4 Core. The term of the P4 Chief Architect is 1 year. 
+The P4 Chief Architect (“Chief Architect”) is responsible for managing the day-to-day operations of the P4 project. The P4 Chief Architect may be a member of the TST or an individual from outside the TST. The TST itself is intended to be an oversight body, and is not intended to have responsibility for patch-level decisions affecting the P4 Core. The term of the P4 Chief Architect is 1 year. 
 
 ## P4 Working Groups
 
@@ -54,24 +54,24 @@ The following technical roles have been defined. The TST, with approval of the C
 * "Reviewer": Anyone can review any patch set. 
 * "Module owner": Someone who can give a +2 review for a part of the codebase and submit code in that area
 * "Project owner": Someone who can give a +2 review and submit anywhere in the codebase
-* "Voting members:" The chief architect, Advisory Board members, TST members, module owners, project owners, and code contributors (who have submitted and had accepted, at least one patch set in the prior twelve (12) months). 
+* "Voting members:" The chief architect, Governing Board members, TST members, module owners, project owners, and code contributors (who have submitted and had accepted, at least one patch set in the prior twelve (12) months). 
 
 ## Governing Board, TST and Chief Architect
 
 ### Current Governing Board
 
-* Nate Foster, Chair (TST Representative),
+* Fabian Ruffy (TST Representative),
 * Dan Lenoski (Google),
-* Deb Chatterjee (Intel), 
+* Anjali Jain (Intel), 
 * Andy Fingerhut (Cisco),
 
 ### Current TST 
 
 * Andy Fingerhut (Chair, 2025 - 2027),
-* Nate Foster (2024 - 2026),
+* Shweta Shrivastava (2026 - 2028),
 * Fabian Ruffy (2025 - 2027),
-* Steffen Smolka (2024 - 2026),
-* Hari Thantry (2024 - 2026),
+* Steffen Smolka (2026 - 2028),
+* Bili Dong (2026 - 2028),
 
 ### Current Chief Architect
 
@@ -122,6 +122,17 @@ In 2020 all five original TST members became members of the initial Advisory Boa
 * Newly elected in 2022 (term expires 2024)
     * Andy Fingerhut
     * Fabian Ruffy
+* Newly elected in 2023 (term expires 2025)
+    * Nate Foster
+    * Steffen Smolka
+    * Hari Thantry
+* Newly elected in 2024 (term expires 2026)
+    * Andy Fingerhut
+    * Fabian Ruffy 
+* Newly elected in 2025 (term expires 2027)
+    * Bili Dong
+    * Shweta Shrivastava
+    * Steffen Smolka
 * Ex-officio member from ONF
     * Larry Peterson
 
@@ -134,12 +145,10 @@ The TST should use a multiple-candidate method of voting, such as Condorcet Heli
 
 At the time of an election, the following events occur:
 * The LF shall solicit the voting members for nominations via mailing list;
-* Voting members may nominate themselves or other voting members for election to the TST;
+* Voting members may nominate themselves or other voting members for election to the TST. Additionally, the TST may nominate an individual at their discretion with a majority vote;
 * The LF distributes the nominees to the P4 mailing lists and conducts the election; 
 * The Chief Architect posts the result to the P4 wiki upon conclusion of the election.
 
-## Governing Board 
 
-Members of the P4 Directed Fund Governing Board are appointed via member benefit. Each Premier member is entitled to appoint one representative to the Governing Board for the duration of their membership term. 
 
 
