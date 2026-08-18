@@ -61,10 +61,12 @@ For the remainder of the 2026 - 2027 term, two positions are up for election. Th
 | zzmic | Contributor |
 | Andy Fingerhut | TST Chair |
 | Fabian Ruffy | TST Member |
-| Hari Thantry | TST Member |
-| Nate Foster | TST Member |
+| Bili Dong | TST Member |
 | Steffen Smolka | TST Member | 
 | Shweta Shrivastava | TST Member | 
+| Shiv Kumar | Governing Board Member |
+| Suresh Kumar | Governing Board Member |
+| Waqar Mohsin | Governing Board Member | 
 
 
 
