@@ -61,16 +61,14 @@ The following technical roles have been defined. The TST, with approval of the C
 ### Current Governing Board
 
 * Fabian Ruffy (TST Representative),
-* Dan Lenoski (Google),
-* Anjali Jain (Intel), 
-* Andy Fingerhut (Cisco),
+* Waqar Mohsin (Google),
+* Suresh Kumar (Intel), 
+* Shiv Kumar (Cisco),
 
 ### Current TST 
 
 * Andy Fingerhut (Chair, 2025 - 2027),
-* Shweta Shrivastava (2026 - 2028),
 * Fabian Ruffy (2025 - 2027),
-* Steffen Smolka (2026 - 2028),
 * Bili Dong (2026 - 2028),
 
 ### Current Chief Architect
