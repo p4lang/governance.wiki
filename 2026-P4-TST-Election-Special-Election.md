@@ -46,6 +46,7 @@ For the remainder of the 2026 - 2027 term, two positions are up for election. Th
 | Mihai Budiu | Contributor |
 | Nitish Kumar | Contributor |
 | Noa Zilberman | Contributor |
+| Peng Qian | Contributor |
 | Prathima Kotikalapudi | Contributor |
 | Rizky Ramadhana Putra Kusnaryanto | Contributor |
 | Rupesh Chiluka | Contributor |
