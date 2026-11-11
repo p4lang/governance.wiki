@@ -70,8 +70,8 @@ The following technical roles have been defined. The TST, with approval of the C
 * Andy Fingerhut (Chair, 2025 - 2027)
 * Fabian Ruffy (2025 - 2027)
 * Bili Dong (2026 - 2028)
-* Jonathan DiLorenzo (2026 - 2027)
-* Muhammad Shahbaz (2026 - 2027)
+* Jonathan DiLorenzo (2026 - 2028)
+* Muhammad Shahbaz (2026 - 2028)
 
 ### Current Chief Architect
 
@@ -98,7 +98,7 @@ The Chief Architect was Nate Foster.
 
 In 2020 all five original TST members became members of the initial Advisory Board. There is no term limit on advisory board members. Nate and Amin also remained members of the TST. Guru resigned from the TST. Larry Peterson was added as an ex-officio member. Nick’s and Jen’s TST terms expired in 2020 requiring 3 positions (Nick, Jen, Guru) to be filled by an election. After soliciting nominations from the community, 3 names were proposed, so all were elected to the TST. 
 
-#### Advisory Board
+#### Advisory Board (disbanded)
 
 * Nate Foster
 * Nick McKeown
