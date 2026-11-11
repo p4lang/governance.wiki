@@ -60,16 +60,18 @@ The following technical roles have been defined. The TST, with approval of the C
 
 ### Current Governing Board
 
-* Fabian Ruffy (TST Representative),
-* Waqar Mohsin (Google),
-* Suresh Kumar (Intel), 
-* Shiv Kumar (Cisco),
+* Fabian Ruffy (TST Representative)
+* Waqar Mohsin (Google)
+* Suresh Kumar (Intel)
+* Shiv Kumar (Cisco)
 
 ### Current TST 
 
-* Andy Fingerhut (Chair, 2025 - 2027),
-* Fabian Ruffy (2025 - 2027),
-* Bili Dong (2026 - 2028),
+* Andy Fingerhut (Chair, 2025 - 2027)
+* Fabian Ruffy (2025 - 2027)
+* Bili Dong (2026 - 2028)
+* Jonathan DiLorenzo (2026 - 2027)
+* Muhammad Shahbaz (2026 - 2027)
 
 ### Current Chief Architect
 
@@ -109,6 +111,8 @@ In 2020 all five original TST members became members of the initial Advisory Boa
 * Continuing from previous TST (term expires 2021)
     * Nate Foster
     * Amin Vahdat
+* Former Ex-officio member from ONF
+    * Larry Peterson
 * Newly elected in 2020 (term expires 2022)
     * Andy Fingerhut
     * Stefan Heule
@@ -129,10 +133,11 @@ In 2020 all five original TST members became members of the initial Advisory Boa
     * Fabian Ruffy 
 * Newly elected in 2025 (term expires 2027)
     * Bili Dong
-    * Shweta Shrivastava
-    * Steffen Smolka
-* Ex-officio member from ONF
-    * Larry Peterson
+    * Shweta Shrivastava (stepped down early)
+    * Steffen Smolka (stepped down early)
+* 2026 Special Election (term expires 2027)
+    * Jonathan DiLorenzo
+    * Muhammad Shahbaz 
 
 ## TST Elections
 
